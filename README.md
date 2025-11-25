@@ -1,5 +1,15 @@
 <h1 align="center">Hi 👋, I'm Rohan-Bhushan-Bawchikar!</h1>
 
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=Rohan-Bawchikar&show_icons=true&locale=en&theme=shades-of-purple&count_private=true&hide_border=true" alt="Rohan-Bawchikar's GitHub Stats" /></p>
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=Rohan-Bawchikar&locale=en&theme=shades-of-purple&layout=compact&hide_border=true" alt="Top Languages" /></p>
+
+<p align="center"><img src="https://streak-stats.demolab.com/?user=Rohan-Bawchikar&theme=shades-of-purple&hide_border=true" alt="GitHub Streak Stats" /></p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rohan-Bawchikar&label=Profile%20views&color=brightgreen&style=flat" alt="Profile Views" />   <a href="https://github.com/sponsors/Rohan-Bawchikar" target="_blank" rel="noreferrer noopener"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-%23db61a2?logo=GitHub-Sponsors&style=social" alt="Sponsor @Rohan-Bawchikar" /></a>
+</p>
+
 <h3 align="center">Full-Stack Developer crafting sleek, high-performance UIs with JavaScript, React, and modern cloud tools.
 Focused on building scalable apps, clean architecture</h3>
 
@@ -47,22 +57,12 @@ Focused on building scalable apps, clean architecture</h3>
 <h3 align="left">Pinned Repositories:</h3>
 <p align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
   <a href="https://github.com/Rohan-Bawchikar/Recipe-Manager-Web-App" target="_blank" rel="noreferrer noopener">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Recipe-Manager-Web-App&theme=default" alt="Rohan-Bawchikar/Recipe-Manager-Web-App" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Recipe-Manager-Web-App&theme=shades-of-purple" alt="Rohan-Bawchikar/Recipe-Manager-Web-App" />
   </a>
   <a href="https://github.com/Rohan-Bawchikar/Automated-Resume-Screening" target="_blank" rel="noreferrer noopener">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Automated-Resume-Screening&theme=default" alt="Rohan-Bawchikar/Automated-Resume-Screening" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Automated-Resume-Screening&theme=shades-of-purple" alt="Rohan-Bawchikar/Automated-Resume-Screening" />
   </a>
   <a href="https://github.com/Rohan-Bawchikar/Compass-Food" target="_blank" rel="noreferrer noopener">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Compass-Food&theme=default" alt="Rohan-Bawchikar/Compass-Food" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Compass-Food&theme=shades-of-purple" alt="Rohan-Bawchikar/Compass-Food" />
   </a>
-</p>
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=Rohan-Bawchikar&show_icons=true&locale=en&theme=default&count_private=true&hide_border=true" alt="Rohan-Bawchikar's GitHub Stats" /></p>
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=Rohan-Bawchikar&locale=en&theme=default&layout=compact&hide_border=true" alt="Top Languages" /></p>
-
-<p align="center"><img src="https://streak-stats.demolab.com/?user=Rohan-Bawchikar&theme=default&hide_border=true" alt="GitHub Streak Stats" /></p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rohan-Bawchikar&label=Profile%20views&color=brightgreen&style=flat" alt="Profile Views" />   <a href="https://github.com/sponsors/Rohan-Bawchikar" target="_blank" rel="noreferrer noopener"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-%23db61a2?logo=GitHub-Sponsors&style=social" alt="Sponsor @Rohan-Bawchikar" /></a>
 </p>
