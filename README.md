@@ -2,155 +2,178 @@
 
 # 👋 Hey there! I'm Rohan Bhushan Bawchikar
 
-### Full-Stack Developer • UI/UX Enthusiast • Problem Solver
+### Software Engineer | Angular • TypeScript • Java • SQL | Enterprise Application Development
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Live-blueviolet?style=for-the-badge)](https://rohan-bawchikar.github.io/rohanbawchikar-portfolio/)
 [![Email](https://img.shields.io/badge/Email-ro.bawchikar07%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ro.bawchikar07@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rohan-bhushan-bawchikar-25725724a)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Rohan-Bawchikar)
 
-<img src="https://komarev.com/ghpvc/?username=Rohan-Bawchikar&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Rohan-Bawchikar&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-> **I don't just write code — I architect experiences.**
+I'm a **Computer Engineering graduate (B.Tech 2025)** passionate about building scalable web applications and learning enterprise software development.
 
-I'm a **Full-Stack Developer** with an obsessive attention to detail and a relentless drive to build scalable, high-performance applications. My code doesn't just work; it **performs, scales, and delights users**.
+My primary interests are **Angular, TypeScript, Java, SQL, ASP.NET Core, and REST APIs**. I enjoy writing clean, maintainable code, solving real-world problems, and continuously improving my software engineering skills through hands-on projects.
 
-### 🎯 What Sets Me Apart
-
-💡 **Problem-Solver at Heart** — I thrive on turning complex challenges into elegant, scalable solutions. Whether it's optimizing database queries, designing intuitive UIs, or architecting microservices, I deliver results that matter.
-
-🎨 **UI/UX Perfectionist** — I can spend hours perfecting a single button until it's pixel-perfect. Why? Because I believe **great design is invisible**. Every interaction should feel natural, every animation purposeful, every pixel intentional.
-
-⚡ **Full-Stack Expertise** — From crafting beautiful, responsive frontends with **React** and modern **JavaScript** to building robust backends with **Node.js**, **Spring Boot**, and **microservices architecture**, I own the entire stack.
-
-🚀 **Continuous Learner** — Currently mastering **Microservices**, **Cloud Deployments (Azure)**, and **Hibernate/JPA** to stay ahead in an ever-evolving tech landscape.
-
-### 💼 My Tech Arsenal
-
-**Frontend:** React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS  
-**Backend:** Node.js, Express, Spring Boot, Hibernate/JPA  
-**Databases:** MongoDB, MySQL  
-**Cloud & DevOps:** Azure, Git, GitHub  
-**Languages:** JavaScript, Java, Python
-
-### 🏆 Track Record
-
-✅ Built and deployed **production-ready full-stack applications**  
-✅ Designed **pixel-perfect, responsive UIs** that users love  
-✅ Optimized application performance for **scalability and speed**  
-✅ Collaborated on **enterprise-level projects** with modern tech stacks
+I believe good software is not only functional but also well-structured, readable, and easy to maintain.
 
 ---
 
-**💬 "I don't chase perfection for ego — I chase it because users deserve the best."**
+# 🎯 Current Focus
 
-### 🎯 What I'm Up To
-
-- 🔭 **Currently Building:** My full-stack portfolio website & enhancing my Recipe Manager Web App
-- 🌱 **Learning:** Full Stack Java Development, Spring Boot, Hibernate/JPA, Microservices & Azure
-- 💬 **Ask Me About:** Frontend Development, React, Full Stack Java, UI/UX Improvements & Project Architecture
-- ⚡ **Fun Fact:** Pixel-perfect designs are my obsession!
+- 🌱 Learning **Angular 19**
+- 🌱 Strengthening **TypeScript**
+- 🌱 Exploring **ASP.NET Core (.NET)**
+- 🌱 Building REST API based applications
+- 🌱 Improving SQL and Java problem-solving
+- ☁️ Learning Microsoft Azure fundamentals
 
 ---
 
-## 💻 Tech Stack
+# 💼 Technical Skills
 
-<div align="center">
+## Languages
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+---
+
+## Frontend
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+---
 
-### Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+## Backend & APIs
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+
+---
+
+## Database
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Tools & Platforms
+---
+
+## Cloud & Tools
+
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Bruno](https://img.shields.io/badge/Bruno-FF6C37?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-</div>
+---
+
+# 🏆 Featured Projects
+
+## 🍳 Smart Recipe Manager (Enterprise TypeScript Edition)
+
+A modern Recipe Management System built using **TypeScript, HTML, CSS, and LocalStorage** following enterprise software development practices.
+
+### Highlights
+
+- Enterprise Folder Structure
+- Object-Oriented Programming
+- TypeScript Interfaces & Enums
+- CRUD Operations
+- LocalStorage Persistence
+- Search & Filtering
+- Responsive UI
+- Dark / Light Theme
+- Service-based Architecture
 
 ---
 
-## 📊 GitHub Analytics
+## 🤖 Automated Resume Screening System
 
-<div align="center">
-  
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rohan-Bawchikar&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=blueviolet&icon_color=blueviolet"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-Bawchikar&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=blueviolet"/>
+Cloud-based AI-powered Resume Screening System developed using Azure services.
 
-<img src="https://streak-stats.demolab.com/?user=Rohan-Bawchikar&theme=radical&hide_border=true&background=0D1117&ring=blueviolet&fire=blueviolet&currStreakLabel=blueviolet" alt="GitHub Streak Stats" />
+### Highlights
 
-</div>
-
----
-
-## 🏆 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Rohan-Bawchikar/Recipe-Manager-Web-App">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Recipe-Manager-Web-App&theme=radical&hide_border=true&bg_color=0D1117&title_color=blueviolet&icon_color=blueviolet" />
-</a>
-<a href="https://github.com/Rohan-Bawchikar/Automated-Resume-Screening">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Automated-Resume-Screening&theme=radical&hide_border=true&bg_color=0D1117&title_color=blueviolet&icon_color=blueviolet" />
-</a>
-
-<a href="https://github.com/Rohan-Bawchikar/Compass-Food">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rohan-Bawchikar&repo=Compass-Food&theme=radical&hide_border=true&bg_color=0D1117&title_color=blueviolet&icon_color=blueviolet" />
-</a>
-
-</div>
+- Azure Form Recognizer
+- Azure Machine Learning
+- Azure Blob Storage
+- Resume Parsing
+- Candidate Ranking
+- React.js Frontend
 
 ---
 
-## 📈 Contribution Graph
+# 📊 GitHub Analytics
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rohan-Bawchikar&bg_color=0d1117&color=8a63d2&line=8a63d2&point=ffffff&area=true&hide_border=true)](https://github.com/Rohan-Bawchikar)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rohan-Bawchikar&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
 
-</div>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-Bawchikar&layout=compact&theme=radical&hide_border=true"/>
 
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=Rohan-Bawchikar&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1)
+<img src="https://streak-stats.demolab.com/?user=Rohan-Bawchikar&theme=radical&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🌟 Let's Connect!
+# 📈 Contribution Graph
 
 <div align="center">
 
-I'm always interested in collaborating on innovative projects and discussing new technologies. Feel free to reach out!
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rohan-Bawchikar&theme=react-dark&hide_border=true)](https://github.com/Rohan-Bawchikar)
 
-[![Portfolio](https://img.shields.io/badge/🚀_View_My_Portfolio-blueviolet?style=for-the-badge)](https://rohan-bawchikar.github.io/rohanbawchikar-portfolio/)
-[![Email](https://img.shields.io/badge/📧_Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ro.bawchikar07@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rohan-bhushan-bawchikar-25725724a)
-[![GitHub Sponsors](https://img.shields.io/badge/❤️_Sponsor-EA4AAA?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/Rohan-Bawchikar)
+</div>
+
+---
+
+# 🏅 GitHub Trophies
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=Rohan-Bawchikar&theme=radical&no-frame=true&no-bg=true&row=1)
+
+</div>
+
+---
+
+# 💡 Currently Learning
+
+- Angular
+- TypeScript
+- ASP.NET Core (.NET)
+- REST APIs
+- SQL Optimization
+- Enterprise Application Development
+
+---
+
+# 🎯 Career Objective
+
+My goal is to build scalable enterprise applications and grow as a Software Engineer by continuously learning modern technologies and contributing to impactful software projects.
+
+---
+
+# 🤝 Let's Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-blueviolet?style=for-the-badge)](https://rohan-bawchikar.github.io/rohanbawchikar-portfolio/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rohan-bhushan-bawchikar-25725724a)
+
+[![Email](https://img.shields.io/badge/Email-ro.bawchikar07%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ro.bawchikar07@gmail.com)
 
 </div>
 
@@ -158,7 +181,7 @@ I'm always interested in collaborating on innovative projects and discussing new
 
 <div align="center">
 
-**⭐ Show some love by starring repositories you find interesting! ⭐**
+⭐ **If you find my projects interesting, feel free to star the repositories!**
 
 ![Snake animation](https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg)
 
@@ -167,9 +190,9 @@ I'm always interested in collaborating on innovative projects and discussing new
 ---
 
 <div align="center">
-  
-*"Building the future, one commit at a time."* 🚀
 
-**Made with ❤️ and lots of ☕**
+### Thanks for visiting my profile! 🚀
+
+*"Keep Learning. Keep Building. Keep Growing."*
 
 </div>
